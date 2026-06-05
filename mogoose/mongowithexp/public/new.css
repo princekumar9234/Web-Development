@@ -1,0 +1,30 @@
+body {
+  margin-left: 70px;
+}
+
+form {
+  padding: 20px;
+  margin: 40px 30%;
+  font-size: 40px;
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  border-radius: 20px;
+  background-color: rgb(240, 225, 204);
+ gap: 30px;
+}
+form input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
+form button {
+  padding: 10px;
+  border: none;
+  border-radius: 50px;
+}

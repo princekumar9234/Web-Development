@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "import and export",
+  "main": "export.js",
+  "dependencies": {
+    "figlet": "^1.8.2",
+    "random-words": "^2.0.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "prince chauhan",
+  "license": "ISC",
+  "type": "module",
+  "postinstall": "husky install"
+}

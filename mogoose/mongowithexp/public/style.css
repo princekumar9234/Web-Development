@@ -1,0 +1,18 @@
+body {
+  margin-left: 60px;
+}
+.chats {
+  background-color: rgb(232, 246, 250);
+  padding: 10px;
+  border-radius: 30px;
+  display: inline-block;
+  width: 31%;
+  font-family: initial;
+}
+.msg {
+  background-color: rgb(41, 41, 241);
+  color: rgb(241, 241, 250);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-family: initial;
+}

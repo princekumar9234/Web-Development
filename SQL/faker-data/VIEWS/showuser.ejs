@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SHOW USERS</title>
+    <style>
+      body {
+        margin-top: 0%;
+        margin: 2%;
+        margin-left: 10%;
+      }
+      table,
+      td,
+      th {
+        border: 2px solid black;
+        
+      }
+      marquee {
+        font-size: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <marquee><h3>This data stored in Database!</h3></marquee>
+    <table>
+      <tr>
+        <th>Id</th>
+        <th>username</th>
+        <th>email</th>
+      </tr>
+      <% for(user of users){ %>
+      <tr>
+        <td><%=user.id%></td>
+        <td><%=user.username%></td>
+        <td><%=user.email%></td>
+        <td>
+          <form method="GET" action="/user/<%=user.id%>/edit">
+            <button>Edit username</button>
+          </form>
+        </td>
+      </tr>
+      <% } %>
+    </table>
+   
+  </body>
+</html>

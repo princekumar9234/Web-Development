@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.navbar{
+    height: 40px;
+    background-color: black;
+    border: 2px solid rgb(83, 110, 228);
+    border-radius: 2%;
+}
+a{
+    margin-right: 90px;
+    text-decoration: none;
+    color: white;
+}
+ div a:hover{
+    color: rgb(52, 222, 106);
+}
+div a:visited{
+    color:rgb(99, 34, 190);
+}
+
+.logo-text{
+    border: 2px solid black;
+    box-shadow: 0 0 20px rgb(19, 28, 19);
+}
+button{
+    background-color: rgb(225, 132, 25);
+    font-weight: bolder;
+    color: rgb(55, 55, 51);
+}
+.about{
+    font-family: Arial,sans-serif;
+    text-align: left;
+    color: black;
+    font-size: medium;
+}

@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #716464;
+}
+
+.topnav {
+  background-color: rgb(235, 223, 132);
+  overflow: hidden;
+  padding: 6px 16px;
+}
+
+.topnav a {
+  float: right;
+  color: rgb(48, 89, 210);
+  text-align: center;
+  padding: 12px 14px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.topnav a:hover {
+  color: #e33a3a;
+}
+.container {
+  display: flex;
+}
+
+.sidebar {
+  background-color: #333;
+  color: white;
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  height: 480px;
+}
+
+.sidebar img {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.sidebar h2 {
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  font-size: 18px;
+}
+
+.sidebar a:hover {
+  background-color: #e33a3a;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.card {
+  background-color: rgb(251, 249, 249);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.info {
+  flex-direction: column;
+}
+
+.info div {
+  margin-bottom: 10px;
+}
+
+.info span {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td {
+  border: 1px solid #ccc;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+}

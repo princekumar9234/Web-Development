@@ -1,0 +1,11 @@
+<%- include("includes/head.ejs") %>
+
+  <body>
+    <!-- how to use conditional statement in ejs  -->
+    <h1>Dice gave value : <%= num %></h1>
+
+    <% if(num == 6) { %>
+    <h2>Nice! roll again</h2>
+    <% } %>
+  </body>
+</html>
